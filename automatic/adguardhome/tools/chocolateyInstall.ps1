@@ -5,11 +5,11 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'AdGuardHome*'
-  url            = 'https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.0/AdGuardHome_windows_386.zip'
-  checksum       = 'a8cdec83f2d0c5bf9e1c1ea0875c862f39834b05ea2b7900c04a378deb5ac57f'
+  url            = 'https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_windows_386.zip'
+  checksum       = '954c2e8e4b417f4cc4ad4ea91bcc45f1444b4382a8b25d4bd7ac3faa1998e843'
   checksumType   = 'sha256'
-  url64bit       = 'https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.0/AdGuardHome_windows_amd64.zip'
-  checksum64     = '538f3863db11a054087e8b31eb7417a2c4b09a4cb689e29d59a49105dad45521'
+  url64bit       = 'https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_windows_amd64.zip'
+  checksum64     = '2a83212fb5216a4f8f3bd9a635bf73f8a7b78608fee5fa00194a2c28a7ba6221'
   checksumType64 = 'sha256'
 }
 

@@ -8,7 +8,7 @@ $packageArgs = @{
   unzipLocation   = $installPath
   softwareName    = 'XYPlorer*'
   url             = 'https://www.xyplorer.com/free-zer/27.20/xyplorer_full_noinstall.zip'
-  checksum        = '47c29321089fc7052f50997c3cce9f55e972dfee6e6328cbb1acb7c6cc0511c3'
+  checksum        = '5a6f158e39301d54a9c0669e4a6caf48fd9132ca24c3049038cfcf462529357e'
   checksumType    = 'sha256'
 }
 

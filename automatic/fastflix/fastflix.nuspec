@@ -4,7 +4,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>fastflix</id>
-    <version>6.3.2</version>
+    <version>6.3.3</version>
     <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/fastflix</packageSourceUrl>
     <owners>Aurocosh</owners>
     <title>FastFlix (Portable)</title>
@@ -27,9 +27,9 @@ It needs `FFmpeg` (version 4.3 or greater required, 5.0+ recommended) under the 
 
 **This is a virtual package.** Upstream's Windows installer is a custom GUI installer with no silent-install support, so this package installs [fastflix.portable](https://community.chocolatey.org/packages/fastflix.portable) instead.
 </description>
-    <releaseNotes>https://github.com/cdgriffith/FastFlix/releases/tag/6.3.2</releaseNotes>
+    <releaseNotes>https://github.com/cdgriffith/FastFlix/releases/tag/6.3.3</releaseNotes>
     <dependencies>
-      <dependency id="fastflix.portable" version="[6.3.2]" />
+      <dependency id="fastflix.portable" version="[6.3.3]" />
     </dependencies>
   </metadata>
   <files>

@@ -6,8 +6,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'topgrade*'
-  url64bit       = 'https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-pc-windows-msvc.zip'
-  checksum64     = 'a411c6267f7bab1d012051594c2bc169a0ba797dcb6236caebdead3e520e030c'
+  url64bit       = 'https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-pc-windows-msvc.zip'
+  checksum64     = '05f047dcf655a21f3caaa7021202af7a8bf1306a8c8e97de0187be646a027973'
   checksumType64 = 'sha256'
 }
 

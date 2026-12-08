@@ -6,8 +6,8 @@ $exeFile = Join-Path $packagePath 'OpenComic.exe'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileFullPath   = $exeFile
-  url64bit       = 'https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic.Portable.2.0.0.exe'
-  checksum64     = '718fb28de15c243da368cd5dca216a05d143bbeeba1db02df22dce7d5fd99fa5'
+  url64bit       = 'https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Portable.2.0.1.exe'
+  checksum64     = 'd9d718fe4580f29e603eb6872af8f807625a51ec405a6042e4a60467c46af782'
   checksumType64 = 'sha256'
 }
 

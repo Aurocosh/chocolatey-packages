@@ -7,8 +7,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'ABDownloadManager*'
-  url64bit       = 'https://github.com/amir1376/ab-download-manager/releases/download/v1.11.4/ABDownloadManager_1.11.4_windows_x64.zip'
-  checksum64     = '5a549b823e4846718a95883bd71b5b43e2bdd026596cbc82fdf38f0253eb6da7'
+  url64bit       = 'https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.zip'
+  checksum64     = 'af84f28988f1d0b76a3064ab205de7317f8cc7ec5fc329aa49abd48d1e3e445c'
   checksumType64 = 'sha256'
 }
 

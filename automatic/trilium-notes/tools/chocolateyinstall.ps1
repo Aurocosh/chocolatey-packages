@@ -7,8 +7,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'trilium*'
-  url64bit       = 'https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-x64.zip'
-  checksum64     = '81bd42b3413f6a5c54fd1a39aa12af72e73d6ca08cdd8826c43ac5cc6a3b87ea'
+  url64bit       = 'https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-x64.zip'
+  checksum64     = '607b7c859898cb903da954e3de1a16bd18f89dc253cd6588e24333b0684b16c3'
   checksumType64 = 'sha256'
 }
 

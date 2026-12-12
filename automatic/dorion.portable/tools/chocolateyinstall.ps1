@@ -7,8 +7,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'Dorion*'
-  url64bit       = 'https://github.com/SpikeHD/Dorion/releases/download/v7.0.1/Dorion_7.0.1_win64_portable.zip'
-  checksum64     = '01e88072f769f84a7390c92e81e0f3fb74228e1cf1f6404b899f6ecd3d1dc017'
+  url64bit       = 'https://github.com/SpikeHD/Dorion/releases/download/v7.1.0/Dorion_7.1.0_win64_portable.zip'
+  checksum64     = '14981b8c061e6a29f4b49fc059d270c69b4a0058b672a1e6b11e27425298c1aa'
   checksumType64 = 'sha256'
 }
 

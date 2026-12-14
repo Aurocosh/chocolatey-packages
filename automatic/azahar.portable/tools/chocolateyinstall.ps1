@@ -5,8 +5,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'azahar*'
-  url64bit       = 'https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-windows-msvc-2127.1.zip'
-  checksum64     = '9f66b733526d965a2a7fbc66b399075ab26d1f74d4bdc0c0d5fe08557769bcf2'
+  url64bit       = 'https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-windows-msvc-2127.1.1.zip'
+  checksum64     = '8112649fa70d582d3df3659991b369b50278c37782cd2881d52cc462fbad22d1'
   checksumType64 = 'sha256'
 }
 

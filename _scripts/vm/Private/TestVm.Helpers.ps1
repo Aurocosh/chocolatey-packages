@@ -3,6 +3,13 @@ function Get-ChocoVmName {
     return $script:DefaultVmName
 }
 
+function Get-ChocoVmCredential {
+    $user = if ($Env:au_TestVmUser) { $Env:au_TestVmUser } else { $script:GuestWinRmUser }
+    $password = if ($Env:au_TestVmPassword) { $Env:au_TestVmPassword } else { $script:GuestWinRmPassword }
+    $secPassword = ConvertTo-SecureString $password -AsPlainText -Force
+    return New-Object System.Management.Automation.PSCredential($user, $secPassword)
+}
+
 function Get-ChocoVagrantPath {
     param([string]$Vagrant)
 

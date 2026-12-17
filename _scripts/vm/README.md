@@ -2,6 +2,8 @@
 
 PowerShell module for Chocolatey package testing on the Hyper-V test VM (`choco-test-vm`). VM lifecycle uses Hyper-V cmdlets; in-guest commands use Vagrant (with WinRM fallback).
 
+**Hyper-V:** test-env `Vagrantfile` must set `winrm.port` / `guest_port` to **5985** under the `:hyperv` provider (global **55985** is VirtualBox NAT only).
+
 ## Load
 
 From the `chocolatey-packages` repo root:
@@ -17,6 +19,7 @@ From the `chocolatey-packages` repo root:
 | `$Env:au_Vagrant` | Path to `my-chocolatey-test-environment` (set by `init.ps1`) |
 | `$Env:au_TestVmName` | Optional VM name override (default: `choco-test-vm`) |
 | `$Env:au_VmSnapshot` | Optional default checkpoint name for restore commands |
+| `$Env:au_TestVmPassword` | Optional guest password (default: `v` in this workspace) |
 
 Hyper-V Administrators group membership is recommended for non-elevated use.
 

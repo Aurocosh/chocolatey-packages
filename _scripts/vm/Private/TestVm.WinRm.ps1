@@ -69,8 +69,7 @@ function Wait-ChocoVmWinRm {
             }
 
             try {
-                $secPassword = ConvertTo-SecureString 'vagrant' -AsPlainText -Force
-                $credential = New-Object System.Management.Automation.PSCredential('vagrant', $secPassword)
+                $credential = Get-ChocoVmCredential
                 $sessionOption = New-PSSessionOption -SkipCACheck -SkipCNCheck -SkipRevocationCheck
                 $session = New-PSSession `
                     -ComputerName $target.ComputerName `
@@ -110,8 +109,7 @@ function Invoke-ChocoVmWinRm {
     }
 
     $target = $script:WinRmTarget
-    $secPassword = ConvertTo-SecureString 'vagrant' -AsPlainText -Force
-    $credential = New-Object System.Management.Automation.PSCredential('vagrant', $secPassword)
+    $credential = Get-ChocoVmCredential
     $sessionOption = New-PSSessionOption -SkipCACheck -SkipCNCheck -SkipRevocationCheck
 
     $session = $null

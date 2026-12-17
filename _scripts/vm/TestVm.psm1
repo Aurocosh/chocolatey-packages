@@ -5,6 +5,9 @@ $script:ChocoPackagesRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Pat
 $script:WinRmPort = 55985
 $script:GuestWinRmPort = 5985
 $script:WinRmTarget = $null
+$script:GuestWinRmUser = 'vagrant'
+# Guest password is "v" in this workspace (stock box uses "vagrant"). Override: $Env:au_TestVmPassword
+$script:GuestWinRmPassword = if ($Env:au_TestVmPassword) { $Env:au_TestVmPassword } else { 'v' }
 $script:GuestTestAllPackagesScript = '& "$env:USERPROFILE/TestAllPackages.ps1"'
 
 $privatePath = Join-Path $PSScriptRoot 'Private'

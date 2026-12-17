@@ -5,8 +5,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'ExifGlass*'
-  url64bit       = 'https://github.com/d2phap/ExifGlass/releases/download/3.0.0.1105/ExifGlass_3.0.0.1105_win-x64.zip'
-  checksum64     = 'b1047a62696a308c0ffa690a4a9866c354d94cb19ab7a5b70fedd7a3e2e54ce9'
+  url64bit       = 'https://github.com/d2phap/ExifGlass/releases/download/3.1.0.1219/ExifGlass_3.1.0.1219_win-x64.zip'
+  checksum64     = 'da9add2f023e3edc36dfd7f9d8e2dec0bcfc3df2b84036676470f5e2230df268'
   checksumType64 = 'sha256'
 }
 

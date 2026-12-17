@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>stoat</id>
+    <version>1.7.0</version>
+    <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/stoat</packageSourceUrl>
+    <owners>Aurocosh</owners>
+    <title>Stoat (Install)</title>
+    <authors>Revolt Platforms Ltd</authors>
+    <projectUrl>https://stoat.chat</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/stoat/img/icon.png</iconUrl>
+    <copyright>Copyright (C) Revolt Platforms Ltd</copyright>
+    <licenseUrl>https://github.com/stoatchat/for-desktop/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/stoatchat/for-desktop</projectSourceUrl>
+    <docsUrl>https://stoat.chat</docsUrl>
+    <bugTrackerUrl>https://github.com/stoatchat/for-desktop/issues</bugTrackerUrl>
+    <tags>stoat chat messaging revolt electron foss</tags>
+    <summary>Open-source group chat desktop client for Stoat</summary>
+    <description>Stoat is an open-source group chat app for friends and communities. This package installs the official Windows desktop client (Electron / Squirrel).
+
+Features include servers and channels, voice chat, file sharing, markdown, roles and moderation tools, and sync across devices. No ads or data selling.
+
+![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/stoat/img/screenshot.png)</description>
+    <releaseNotes>https://github.com/stoatchat/for-desktop/releases/tag/v1.7.0</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

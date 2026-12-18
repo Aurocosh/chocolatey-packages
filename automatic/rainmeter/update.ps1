@@ -4,7 +4,7 @@ Import-Module "$PSScriptRoot/../../_scripts/my_functions.psm1"
 $release = Get-LatestGithubRelease `
     -GitUser rainmeter `
     -RepoName rainmeter `
-    -MainUrl64Regex "Rainmeter-\d+\.\d+\.\d+.exe"
+    -MainUrl64Regex "Rainmeter-\d+(?:\.\d+)+\.exe$"
 
 function global:au_SearchReplace {
     @{

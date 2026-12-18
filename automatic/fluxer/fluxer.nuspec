@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>fluxer</id>
+    <version>2026.1213.22759</version>
+    <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/fluxer</packageSourceUrl>
+    <owners>Aurocosh</owners>
+    <title>Fluxer (Install)</title>
+    <authors>Fluxer Platform AB</authors>
+    <projectUrl>https://fluxer.com</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/fluxer/img/icon.png</iconUrl>
+    <copyright>Copyright (C) Fluxer Platform AB</copyright>
+    <licenseUrl>https://github.com/fluxerapp/fluxer/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/fluxerapp/fluxer</projectSourceUrl>
+    <docsUrl>https://docs.fluxer.com</docsUrl>
+    <bugTrackerUrl>https://feedback.fluxer.com</bugTrackerUrl>
+    <tags>fluxer chat messaging voip electron foss</tags>
+    <summary>Open-source instant messaging and VoIP desktop client for Fluxer</summary>
+    <description>Fluxer is a free and open-source instant messaging and VoIP chat app for friends, groups, and communities. This package installs the official Windows x64 desktop client (Electron / Velopack).
+
+Features include servers and channels, voice chat, file sharing, and sync across devices.
+
+![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/fluxer/img/screenshot.png)</description>
+    <releaseNotes>https://github.com/fluxerapp/fluxer/releases/tag/fluxer-desktop-stable@2026.1213.22759</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

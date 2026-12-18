@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>kotatsu-desktop</id>
+    <version>0.4.5</version>
+    <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/kotatsu-desktop</packageSourceUrl>
+    <owners>Aurocosh</owners>
+    <title>Kotatsu Desktop (Install)</title>
+    <authors>Kishore Kumar</authors>
+    <projectUrl>https://github.com/QuantumKish16/Kotatsu-Desktop</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/kotatsu-desktop/img/icon.png</iconUrl>
+    <copyright>Copyright (C) Kotatsu Desktop Contributors</copyright>
+    <licenseUrl>https://github.com/QuantumKish16/Kotatsu-Desktop/blob/master/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/QuantumKish16/Kotatsu-Desktop</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/QuantumKish16/Kotatsu-Desktop/issues</bugTrackerUrl>
+    <tags>kotatsu-desktop kotatsu manga reader comics kotlin compose foss</tags>
+    <summary>Unofficial desktop manga reader built with Kotlin and Compose Multiplatform</summary>
+    <description>Kotatsu Desktop is an unofficial Windows/Linux port of Kotatsu-Redo: a multi-source manga reader with library management, offline downloads, tracker sync, and a desktop-first reader. This package installs the official Windows x64 MSI.
+
+Features include 1,000+ manga sources, global search, offline chapter downloads, AniList/MangaBaka tracking, system-tray background updates, and configurable reading modes (single page, two-page, webtoon, horizontal strip).
+
+This is a community desktop port and is not affiliated with the original Kotatsu developers. The app does not host manga; content comes from user-configured third-party sources.
+
+![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/kotatsu-desktop/img/screenshot.png)</description>
+    <releaseNotes>https://github.com/QuantumKish16/Kotatsu-Desktop/releases/tag/v0.4.5</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

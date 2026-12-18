@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>knovum</id>
+    <version>0.6.1</version>
+    <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/knovum</packageSourceUrl>
+    <owners>Aurocosh</owners>
+    <title>Knovum (Install)</title>
+    <authors>Zane</authors>
+    <projectUrl>https://knovum.app</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/knovum/img/icon.png</iconUrl>
+    <copyright>Copyright (c) madebyzan</copyright>
+    <licenseUrl>https://github.com/madebyzan/knovum/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/madebyzan/knovum</projectSourceUrl>
+    <docsUrl>https://knovum.app</docsUrl>
+    <bugTrackerUrl>https://github.com/madebyzan/knovum/issues</bugTrackerUrl>
+    <tags>knovum ai-knowledge-base ai-notes desktop-app heptabase-alternative infinite-canvas knowledge-graph knowledge-management local-ai local-first local-llm mcp note-taking notebooklm-alternative notion-alternative obsidian-alternative offline-first pkm research tauri transcription</tags>
+    <summary>A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.</summary>
+    <description>Knovum is a local-first desktop workspace for gathering, exploring, and creating with your own knowledge. Bring notes, saved webpages and videos, meeting recordings, PDFs, Office documents, images, and code into one visual space. Organize them on an infinite canvas, discover connections, search across your library, and ask questions with answers that cite the source passage, page, or timestamp.
+
+Your library stays on your machine — there is no Knovum account or cloud. Search, transcription, OCR, and other supported AI capabilities can run locally; when you choose a cloud model, only the task context is sent to the provider you selected.
+
+## Features
+
+- Collect notes, webpages, videos, recordings, PDFs, Office files, images, and code in a Space
+- Infinite canvas with sections, groups, tags, Saved Views, and open JSON Canvas (`.canvas`) exchange
+- Hybrid keyword and vector search on-device (Qwen3 embeddings + LanceDB)
+- Verifiable AI answers with citations back to the exact source location
+- Structured knowledge objects (Concept, Question, Claim, Evidence, Experiment, Decision) and relationships
+- Create documents, images, video, subtitles, or voice from selected material with a recorded provenance trail
+- Builtin Agent plus desktop Agents via ACP; loopback MCP server for Space access
+- On-device Whisper transcription, OCR, speech tools, and image utilities (models downloaded on first use)
+
+Requires Windows 10 version 2004 or later (x64).
+
+![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/knovum/img/screenshot.png)</description>
+    <releaseNotes>https://github.com/madebyzan/knovum/releases/tag/v0.6.1</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

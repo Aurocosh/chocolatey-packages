@@ -9,7 +9,7 @@
     <owners>Aurocosh, figgycity50, doc</owners>
     <title>Rainmeter (Install)</title>
     <authors>Rainmeter</authors>
-    <projectUrl>https://www.rainmeter.net/</projectUrl>
+    <projectUrl>https://www.rainmeter.net</projectUrl>
     <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/rainmeter/img/icon.png</iconUrl>
     <licenseUrl>https://github.com/rainmeter/rainmeter/blob/master/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
@@ -22,6 +22,8 @@
 
 Rainmeter allows you to display customizable skins on your desktop, from hardware usage meters to fully functional audio visualizers.
 You are only limited by your imagination and creativity.
+
+Rainmeter 5.0 requires 64-bit Windows 10 version 1903 (build 18362) or later, or Windows 11. **On older 64-bit Windows builds this package installs Rainmeter 4.5.28 instead**, the last release that supports those systems. The installer prints a warning when the fallback is used.
 
 ## Community Showcase
 ![Geometry](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/rainmeter/img/geometry.png)

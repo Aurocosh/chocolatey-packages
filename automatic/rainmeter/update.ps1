@@ -9,6 +9,7 @@ $release = Get-LatestGithubRelease `
 function global:au_SearchReplace {
     @{
         ".\tools\chocolateyInstall.ps1" = @{
+            # Only the current Rainmeter release is auto-updated. The 4.5.28 fallback stays pinned.
             "(?i)(^\s*url64bit\s*=\s*)('.*')"   = "`$1'$($Latest.URL64)'"
             "(?i)(^\s*checksum64\s*=\s*)('.*')" = "`$1'$($Latest.Checksum64)'"
         }

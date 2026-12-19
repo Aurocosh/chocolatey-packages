@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>rymdport</id>
+    <version>3.9.1</version>
+    <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/rymdport</packageSourceUrl>
+    <owners>Aurocosh</owners>
+    <title>Rymdport (Portable)</title>
+    <authors>Jacob Alzén</authors>
+    <projectUrl>https://rymdport.github.io</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/rymdport/img/icon.png</iconUrl>
+    <copyright>Copyright (c) 2025 Jacob Alzén</copyright>
+    <licenseUrl>https://github.com/Jacalz/rymdport/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/Jacalz/rymdport</projectSourceUrl>
+    <docsUrl>https://github.com/Jacalz/rymdport/wiki</docsUrl>
+    <bugTrackerUrl>https://github.com/Jacalz/rymdport/issues</bugTrackerUrl>
+    <tags>rymdport wormhole-gui magic-wormhole file-transfer sharing encryption fyne go portable</tags>
+    <summary>Easy encrypted sharing of files, folders, and text between devices</summary>
+    <description>Rymdport (formerly wormhole-gui) is a cross-platform application that lets you easily and safely share files, folders, and text between devices. The data is sent securely with end-to-end encryption using the same protocol as magic-wormhole. This means that Rymdport can talk not only to itself, but also to other wormhole clients.
+
+The transfers are implemented using a native Go implementation of magic-wormhole. Rymdport compiles into a native binary with no runtime dependencies.
+
+This package installs the portable Windows x64 build.
+
+![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/rymdport/img/screenshot.png)
+    </description>
+    <releaseNotes>https://github.com/Jacalz/rymdport/releases/tag/v3.9.1</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

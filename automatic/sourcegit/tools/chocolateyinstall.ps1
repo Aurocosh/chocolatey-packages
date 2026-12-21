@@ -5,8 +5,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'SourceGit*'
-  url64bit       = 'https://github.com/sourcegit-org/sourcegit/releases/download/v2026.25/sourcegit_2026.25.win-x64.zip'
-  checksum64     = '7e7f2acdf441614172a3125f141e1d52ebc1a88da993eca9172504cab35cb3be'
+  url64bit       = 'https://github.com/sourcegit-org/sourcegit/releases/download/v2026.26/sourcegit_2026.26.win-x64.zip'
+  checksum64     = '3323805241ae95bad2da6ff0e4a60f03e9d3b1aea8a7afa7142c05e294c2f766'
   checksumType64 = 'sha256'
 }
 

@@ -4,7 +4,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>kotatsu-desktop</id>
-    <version>0.4.5</version>
+    <version>0.4.6</version>
     <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/kotatsu-desktop</packageSourceUrl>
     <owners>Aurocosh</owners>
     <title>Kotatsu Desktop (Install)</title>
@@ -25,7 +25,7 @@ Features include 1,000+ manga sources, global search, offline chapter downloads,
 This is a community desktop port and is not affiliated with the original Kotatsu developers. The app does not host manga; content comes from user-configured third-party sources.
 
 ![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/kotatsu-desktop/img/screenshot.png)</description>
-    <releaseNotes>https://github.com/QuantumKish16/Kotatsu-Desktop/releases/tag/v0.4.5</releaseNotes>
+    <releaseNotes>https://github.com/QuantumKish16/Kotatsu-Desktop/releases/tag/v0.4.6</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

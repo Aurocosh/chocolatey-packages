@@ -4,7 +4,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>knovum</id>
-    <version>0.6.1</version>
+    <version>0.6.2</version>
     <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/knovum</packageSourceUrl>
     <owners>Aurocosh</owners>
     <title>Knovum (Install)</title>
@@ -37,7 +37,7 @@ Your library stays on your machine — there is no Knovum account or cloud. Sear
 Requires Windows 10 version 2004 or later (x64).
 
 ![Screenshot](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/knovum/img/screenshot.png)</description>
-    <releaseNotes>https://github.com/madebyzan/knovum/releases/tag/v0.6.1</releaseNotes>
+    <releaseNotes>https://github.com/madebyzan/knovum/releases/tag/v0.6.2</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

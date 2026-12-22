@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = "Stop"
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64 = "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.3/UnityHubSetup-4.0.3-x64-msix-converter.exe"
-$checksum64 = "55ebf1f2b5733113e4230974babc649484cb5ab7690167bc80947bd8eff0a900"
+$url64 = "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.4/UnityHubSetup-4.0.4-x64-msix-converter.exe"
+$checksum64 = "9ffe38308384af0e91968cabef4057b7830fc12b1ac557d4282d2f392e67faf4"
 
 $installArgs = '/S'  # NSIS
 

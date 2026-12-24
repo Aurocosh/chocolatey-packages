@@ -6,8 +6,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'AutoScreenshot*'
-  url64bit       = 'https://github.com/artem78/AutoScreenshot/releases/download/v1.23.4.100/AutoScreenshot_v1.23.4.100_Windows_x64_portable.zip'
-  checksum64     = 'f81bc6c1905cf49829ea8f3d6bc5c586e297820a23ec121aa8c1ed6e2de4dd87'
+  url64bit       = 'https://github.com/artem78/AutoScreenshot/releases/download/v1.23.4.200/AutoScreenshot_v1.23.4.200_Windows_x64_portable.zip'
+  checksum64     = 'd40aa62e60ff66520fce9a112290319e6377c35a53f2d03b7c7b43a25c953bf4'
   checksumType64 = 'sha256'
 }
 

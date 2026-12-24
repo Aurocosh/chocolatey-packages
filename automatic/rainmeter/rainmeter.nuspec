@@ -4,7 +4,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>rainmeter</id>
-    <version>5.0.1</version>
+    <version>5.0.2</version>
     <packageSourceUrl>https://github.com/Aurocosh/chocolatey-packages/tree/master/automatic/rainmeter</packageSourceUrl>
     <owners>Aurocosh, figgycity50, doc</owners>
     <title>Rainmeter (Install)</title>
@@ -32,7 +32,7 @@ Rainmeter 5.0 requires 64-bit Windows 10 version 1903 (build 18362) or later, or
 
 ![Rime](https://cdn.statically.io/gh/Aurocosh/chocolatey-packages/master/automatic/rainmeter/img/rime.png)
 </description>
-    <releaseNotes>https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402</releaseNotes>
+    <releaseNotes>https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423</releaseNotes>
   </metadata>
   <files>
     <!-- this section controls what actually gets packaged into the Chocolatey package -->

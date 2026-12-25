@@ -7,8 +7,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'lan-mouse*'
-  url64bit       = 'https://github.com/feschber/lan-mouse/releases/download/v0.11.0/lan-mouse-windows-x86_64.zip'
-  checksum64     = 'f94f4e9bc6e64c5f97f497e6491f3cf478c80f2b2a3e13d88ea18cea581c06a0'
+  url64bit       = 'https://github.com/feschber/lan-mouse/releases/download/v0.12.0/lan-mouse-windows-x86_64.zip'
+  checksum64     = '9c28230fccdb984da367e9b951109d1bc25ecb7d0f9b2da3b32f1ffa24005871'
   checksumType64 = 'sha256'
 }
 

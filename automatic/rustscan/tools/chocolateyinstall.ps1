@@ -1,4 +1,4 @@
-$toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
+﻿$toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packagePath = $(Split-Path -parent $toolsDir)
 $installPath = Join-Path $packagePath 'files'
 
@@ -6,11 +6,11 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'rustscan*'
-  url            = 'https://github.com/bee-san/RustScan/releases/download/2.4.1/x86-windows-rustscan.exe.zip'
-  checksum       = '5d5386d27c4c43ab144ce47f0dfcbb37d40d0c5f40127db1e6032a098380d3d6'
+  url            = 'https://github.com/bee-san/RustScan/releases/download/4.0.1/x86-windows-rustscan.zip'
+  checksum       = '83b8c7827969f70546b9a9f20dbd73badf703613349bb64d4ae2625d38ee70b9'
   checksumType   = 'sha256'
-  url64bit       = 'https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-windows-rustscan.exe.zip'
-  checksum64     = 'e26c16f3adccb3c9dd737068941d1de850939b80193c5156218079582f5a7685'
+  url64bit       = 'https://github.com/bee-san/RustScan/releases/download/4.0.1/x86_64-windows-rustscan.zip'
+  checksum64     = '1ed964316435aeb04b2ff18f29bacc819762103ee2b2e88ded048cbc103201af'
   checksumType64 = 'sha256'
 }
 

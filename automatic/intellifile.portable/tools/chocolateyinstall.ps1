@@ -7,8 +7,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $packagePath
   softwareName   = 'IntelliFile*'
-  url64bit       = 'https://github.com/mihaimoga/IntelliFile/releases/download/v1.50/IntelliFile.zip'
-  checksum64     = 'c511492e9ba0b58093171caa66c8546e38cc8f9d62902d57129dd618c9f8fd2d'
+  url64bit       = 'https://github.com/mihaimoga/IntelliFile/releases/download/v2.01/IntelliFile.zip'
+  checksum64     = '4ae049b9f2fe94be1f2c0a604fc1ccd76adbe1bc1993b590c94e7665228bd0c0'
   checksumType64 = 'sha256'
 }
 

@@ -4,8 +4,8 @@ Import-Module "$PSScriptRoot/../../_scripts/my_functions.psm1"
 $release = Get-LatestGithubRelease `
     -GitUser bee-san `
     -RepoName RustScan `
-    -MainUrl32Regex "x86-windows-rustscan.exe.zip" `
-    -MainUrl64Regex "x86_64-windows-rustscan.exe.zip"
+    -MainUrl32Regex "x86-windows-rustscan\.zip$" `
+    -MainUrl64Regex "x86_64-windows-rustscan\.zip$"
 
 function global:au_SearchReplace {
     @{

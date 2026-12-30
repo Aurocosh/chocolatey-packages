@@ -3,9 +3,9 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url64bit       = 'https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Setup.2.0.1.exe'
+  url64bit       = 'https://github.com/ollm/OpenComic/releases/download/v2.0.2/OpenComic.Setup.2.0.2.exe'
   softwareName   = 'opencomic*'
-  checksum64     = '69e26a3daa1c3c0a88aae9d4e2ca5edca604eac6143662b3005b34179e97f368'
+  checksum64     = 'ea639f50420c8e36ad010eaf51f70a4ffdc275f57376fca67927dbf7d905ffb7'
   checksumType64 = 'sha256'
   validExitCodes = @(0, 3010, 1641)
   silentArgs     = '/S'  # NSIS

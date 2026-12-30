@@ -9,8 +9,8 @@ $packageArgs = @{
   # url            = 'https://github.com/rigaya/NVEnc/releases/download/9.38/NVEncC_9.38_Win32.7z' # x86 temporarily disabled
   # checksum       = '5db7651070dc45002f9007bb42195b1cb1814b0564f5ea0b8e7caf1d4e33e25f' # x86 temporarily disabled
   # checksumType   = 'sha256' # x86 temporarily disabled
-  url64bit       = 'https://github.com/rigaya/NVEnc/releases/download/9.45/NVEncC_9.45_x64.7z'
-  checksum64     = 'f4eb5f73492685a628219e90ef01e58154319203ca338d191534b865512ea2a7'
+  url64bit       = 'https://github.com/rigaya/NVEnc/releases/download/9.46/NVEncC_9.46_x64.7z'
+  checksum64     = '8015abd66ddf3d1a5e611b1f47e332a8146338fc18c95fa1c65a842842236edf'
   checksumType64 = 'sha256'
 }
 

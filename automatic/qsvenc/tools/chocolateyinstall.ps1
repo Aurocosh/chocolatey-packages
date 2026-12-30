@@ -9,8 +9,8 @@ $packageArgs = @{
   # url            = 'https://github.com/rigaya/QSVEnc/releases/download/8.34/QSVEncC_8.34_Win32.7z' # x86 temporarily disabled
   # checksum       = 'd0c3ce2ad7ced17e28cbd774503c31dc119ddbd81fcfaa5ce95b2fd3e62eb6da' # x86 temporarily disabled
   # checksumType   = 'sha256' # x86 temporarily disabled
-  url64bit       = 'https://github.com/rigaya/QSVEnc/releases/download/8.41/QSVEncC_8.41_x64.7z'
-  checksum64     = 'aeb8b4d16cd3b258c8d9635291bc2b25fa8359585f99d76bb14b0cff98e39ae2'
+  url64bit       = 'https://github.com/rigaya/QSVEnc/releases/download/8.42/QSVEncC_8.42_x64.7z'
+  checksum64     = '472f1db513ed83c336a90800a9e6f7861cbcb2ca5d25095d71279e0dced6930c'
   checksumType64 = 'sha256'
 }
 

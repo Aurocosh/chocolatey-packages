@@ -7,11 +7,11 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $installPath
   softwareName   = 'Telegram*'
-  url            = 'https://github.com/forkgram/tdesktop/releases/download/v7.5.4/Telegram_x86.zip'
-  checksum       = 'bff75caae26f8064edf2442ac72a0fde4bc975e673d143faed8b5d983b1c3803'
+  url            = 'https://github.com/forkgram/tdesktop/releases/download/v7.6.0/Telegram_x86.zip'
+  checksum       = '05322c6f58a093b99b0f1a2126a640e61ac1f1ef7b60990bacce307be89d10cb'
   checksumType   = 'sha256'
-  url64bit       = 'https://github.com/forkgram/tdesktop/releases/download/v7.5.4/Telegram.zip'
-  checksum64     = 'ea44ae2fcf5e4a45a11415dfdefcbe5b8bbde2d28856acf8d8d4664db1ee1218'
+  url64bit       = 'https://github.com/forkgram/tdesktop/releases/download/v7.6.0/Telegram.zip'
+  checksum64     = 'efb9380d7226b3e9225c0f585e1efd2f09816d15c5f867ff3aa60188302d9a1b'
   checksumType64 = 'sha256'
 }
 
